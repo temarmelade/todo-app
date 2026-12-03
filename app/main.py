@@ -7,7 +7,7 @@ todos = []
 
 @app.get("/health")
 def health():
-    return jsonify(status="ok")
+    return jsonify(status="ok", version="1.1")
 
 
 @app.get("/todos")

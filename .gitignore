@@ -1,3 +1,8 @@
 .venv/
 __pycache__/
 .pytest_cache/
+
+# Lab 7: настоящий Secret и логи скриптов
+k8s/secret.yaml
+logs/
+.DS_Store
